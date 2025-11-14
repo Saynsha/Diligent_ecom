@@ -1,10 +1,10 @@
-Quick Start Guide:
+# Quick Start Guide:
 1. git clone https://github.com/Saynsha/Diligent_ecom.git
 
-2. Then move into the project:
+# 2. Then move into the project:
 cd Diligent_ecom
 
-3. Verify Project Structure
+# 3. Verify Project Structure
 After cloning, you should see:
 
 diligent/
@@ -25,13 +25,13 @@ diligent/
 ├── README.md
 └── .gitignore
 
-4. Install Requirements (Python 3):
+# 4. Install Requirements (Python 3):
 This project uses only lightweight Python modules.
 Install dependencies:
 pip install faker pandas
 
 
-5. Generate Synthetic E-Commerce Data: 
+# 5. Generate Synthetic E-Commerce Data: 
 This script will create 20+ CSV files representing realistic e-commerce data like " customers, orders, order_items, shipments, payments, refunds, reviews)
 Run: python src/generate_data.py
 
@@ -45,7 +45,7 @@ data_raw/
   refunds.csv
   ...
 
-7. Load All Data Into SQLite:
+# 7. Load All Data Into SQLite:
 Run: python src/load_sqlite.py
 
 Expected output:
@@ -56,13 +56,13 @@ Expected output:
 ...
 [INFO] All tables loaded successfully.
 
-8. A new file will appear: ecom.db  
+# 8. A new file will appear: ecom.db  
 
-9. Run Analytics Queries (Using the sqlite3 CLI):
+# 9. Run Analytics Queries (Using the sqlite3 CLI):
 sqlite3 --version
 sqlite3 ecom.db < sql/analytics.sql
 
-10. Try out the complex quesries to fetch insights aboit the ecommerce platform:
+# 10. Try out the complex quesries to fetch insights aboit the ecommerce platform:
 
 10.1  Top 20 customers by total revenue from successful payments
 "SELECT
@@ -82,7 +82,7 @@ LIMIT 20;"
 ****Other complex queries involving joins are in this directory path: diligent\sql\analytics.sql *****
 
 
-11. Have fun exploring your Ecommerce world: 
+# 11. Have fun exploring your Ecommerce world: 
 Try Queries Manually:
 11.1 Start SQLite shell: sqlite3 ecom.db
 11.2 List all tables: .tables
