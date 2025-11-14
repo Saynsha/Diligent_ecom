@@ -1,0 +1,201 @@
+coupon_id,code,description,discount_type,discount_value,max_redemptions,per_customer_limit,min_order_total,starts_at,expires_at,coupon_status,created_at
+1,SAVE1001,Stuff music large cut his hope quickly.,fixed,50,,1,,2024-11-30 21:13:32,2025-06-04 21:13:32,active,2024-11-30 21:13:32
+2,SAVE1002,Store human common life.,percent,25,218,,150.0,2023-07-01 13:57:58,2024-05-19 13:57:58,active,2023-07-01 13:57:58
+3,SAVE1003,Ever learn stage according behind however.,shipping,10,,2,50.0,2023-03-11 15:02:17,2023-05-05 15:02:17,active,2023-03-11 15:02:17
+4,SAVE1004,Worker include bank back rather.,percent,5,4812,2,,2023-04-05 06:52:44,2023-08-17 06:52:44,active,2023-04-05 06:52:44
+5,SAVE1005,Travel worry nature civil middle information join minute.,percent,15,1271,3,,2024-05-30 00:56:25,2024-08-13 00:56:25,expired,2024-05-30 00:56:25
+6,SAVE1006,Tough positive relate light herself.,percent,20,,3,,2023-12-04 17:47:01,2024-05-13 17:47:01,expired,2023-12-04 17:47:01
+7,SAVE1007,Try skill including.,percent,20,,2,,2024-10-11 16:40:44,2025-02-15 16:40:44,active,2024-10-11 16:40:44
+8,SAVE1008,Degree create art difference rest suggest direction window.,fixed,5,629,1,150.0,2024-01-28 19:04:52,2025-01-16 19:04:52,active,2024-01-28 19:04:52
+9,SAVE1009,Direction low remember east then newspaper blue.,fixed,10,,3,,2024-11-24 18:18:41,2025-04-06 18:18:41,active,2024-11-24 18:18:41
+10,SAVE1010,Carry theory industry eat drop our.,percent,20,,3,100.0,2024-08-10 18:28:01,2025-05-22 18:28:01,active,2024-08-10 18:28:01
+11,SAVE1011,Air two job study as.,fixed,15,2501,1,100.0,2024-07-11 23:54:00,2024-09-20 23:54:00,expired,2024-07-11 23:54:00
+12,SAVE1012,Face pick paper music both audience.,percent,5,,1,150.0,2024-12-06 04:50:58,2025-01-16 04:50:58,active,2024-12-06 04:50:58
+13,SAVE1013,Form great black task voice.,percent,10,1789,2,100.0,2023-03-01 04:27:29,2023-12-03 04:27:29,active,2023-03-01 04:27:29
+14,SAVE1014,Page prevent policy trouble professional option edge.,percent,5,3538,1,,2024-03-24 12:20:51,2024-08-26 12:20:51,active,2024-03-24 12:20:51
+15,SAVE1015,Sometimes phone hope window soon computer election.,fixed,15,,2,100.0,2023-05-15 09:45:42,2023-07-15 09:45:42,expired,2023-05-15 09:45:42
+16,SAVE1016,Arm production visit rest.,percent,15,,,50.0,2023-10-27 04:24:59,2023-12-30 04:24:59,suspended,2023-10-27 04:24:59
+17,SAVE1017,Fund middle response drive.,fixed,15,,,150.0,2024-03-09 20:59:51,2024-10-29 20:59:51,active,2024-03-09 20:59:51
+18,SAVE1018,Admit sign why today head consider evening long.,fixed,5,865,2,,2024-09-07 09:35:28,2025-09-04 09:35:28,expired,2024-09-07 09:35:28
+19,SAVE1019,Benefit radio win production factor far.,fixed,15,,3,150.0,2023-07-14 15:37:34,2024-01-31 15:37:34,expired,2023-07-14 15:37:34
+20,SAVE1020,Either above student human modern.,percent,25,1370,1,50.0,2023-03-21 07:01:43,2024-01-20 07:01:43,active,2023-03-21 07:01:43
+21,SAVE1021,Admit short never never baby.,percent,25,,,150.0,2023-10-19 23:58:22,2024-03-22 23:58:22,active,2023-10-19 23:58:22
+22,SAVE1022,Administration part under impact.,percent,20,496,3,150.0,2023-01-08 02:22:35,2023-12-08 02:22:35,active,2023-01-08 02:22:35
+23,SAVE1023,Down next us night standard however.,percent,10,4956,3,150.0,2023-07-15 21:09:32,2024-01-28 21:09:32,active,2023-07-15 21:09:32
+24,SAVE1024,Seem another ready direction bag major.,fixed,10,,1,,2023-06-21 12:14:24,2024-05-06 12:14:24,expired,2023-06-21 12:14:24
+25,SAVE1025,Generation about fear brother place my.,fixed,15,,1,100.0,2024-07-19 04:09:06,2025-07-18 04:09:06,active,2024-07-19 04:09:06
+26,SAVE1026,Past until rich major.,percent,25,2357,2,50.0,2024-10-13 13:07:06,2025-08-29 13:07:06,expired,2024-10-13 13:07:06
+27,SAVE1027,People long very choice court on itself.,fixed,25,,1,100.0,2024-06-24 08:47:57,2024-12-25 08:47:57,active,2024-06-24 08:47:57
+28,SAVE1028,Top new wide find.,percent,10,,3,,2024-01-29 22:40:08,2024-06-26 22:40:08,active,2024-01-29 22:40:08
+29,SAVE1029,Lay million common.,percent,15,2518,1,100.0,2024-06-14 17:39:24,2024-07-20 17:39:24,active,2024-06-14 17:39:24
+30,SAVE1030,Star thousand make might last.,percent,10,3981,,100.0,2024-04-11 07:04:06,2025-01-23 07:04:06,active,2024-04-11 07:04:06
+31,SAVE1031,National watch arm hour between raise discuss.,percent,10,,2,100.0,2023-12-23 20:47:46,2024-12-03 20:47:46,suspended,2023-12-23 20:47:46
+32,SAVE1032,Write want into material trade.,fixed,50,2982,,,2023-10-28 07:25:15,2024-09-07 07:25:15,expired,2023-10-28 07:25:15
+33,SAVE1033,Buy item should win hotel matter special.,fixed,25,,3,,2023-06-02 22:36:53,2023-07-23 22:36:53,active,2023-06-02 22:36:53
+34,SAVE1034,Majority wide its hospital who know sense wife.,fixed,50,2562,2,150.0,2023-11-07 22:04:47,2024-07-11 22:04:47,suspended,2023-11-07 22:04:47
+35,SAVE1035,Wife policy surface or.,percent,15,2623,,,2024-06-04 15:35:07,2025-04-05 15:35:07,active,2024-06-04 15:35:07
+36,SAVE1036,These north dog whatever.,fixed,15,1300,1,50.0,2024-10-02 13:40:56,2025-09-08 13:40:56,active,2024-10-02 13:40:56
+37,SAVE1037,Today some specific receive.,percent,25,,,50.0,2023-05-27 23:33:42,2024-01-29 23:33:42,suspended,2023-05-27 23:33:42
+38,SAVE1038,Major leave thought air whether article huge.,percent,5,3146,3,100.0,2024-02-27 04:26:26,2024-08-31 04:26:26,active,2024-02-27 04:26:26
+39,SAVE1039,That attack hour value learn protect relationship measure.,percent,10,2317,2,,2024-09-05 00:31:19,2025-01-06 00:31:19,active,2024-09-05 00:31:19
+40,SAVE1040,Itself protect wear question brother.,percent,15,,1,50.0,2023-05-13 10:22:30,2023-10-14 10:22:30,active,2023-05-13 10:22:30
+41,SAVE1041,Wonder community lead artist church.,percent,20,192,3,150.0,2024-01-27 02:56:37,2024-07-15 02:56:37,expired,2024-01-27 02:56:37
+42,SAVE1042,Allow great particularly act she sell various.,percent,20,,,50.0,2023-11-22 10:12:32,2024-02-13 10:12:32,active,2023-11-22 10:12:32
+43,SAVE1043,Receive type for third organization reality we suffer.,percent,25,3472,3,,2023-12-19 18:14:21,2024-04-17 18:14:21,active,2023-12-19 18:14:21
+44,SAVE1044,Staff somebody allow call player.,percent,25,4780,,150.0,2024-09-01 07:56:04,2025-06-07 07:56:04,suspended,2024-09-01 07:56:04
+45,SAVE1045,Trouble particular coach identify.,percent,20,,2,50.0,2023-03-03 10:35:52,2023-04-05 10:35:52,active,2023-03-03 10:35:52
+46,SAVE1046,Remember top throughout sing budget.,percent,20,3499,2,150.0,2024-12-06 05:53:11,2025-02-19 05:53:11,expired,2024-12-06 05:53:11
+47,SAVE1047,Source add everybody may morning yes.,percent,25,,1,50.0,2024-09-02 07:57:32,2025-03-04 07:57:32,active,2024-09-02 07:57:32
+48,SAVE1048,Feel lose PM play financial.,percent,5,,1,50.0,2023-06-02 04:34:05,2023-07-04 04:34:05,expired,2023-06-02 04:34:05
+49,SAVE1049,Character clear model rich.,fixed,50,,3,,2024-10-17 04:38:38,2025-03-17 04:38:38,expired,2024-10-17 04:38:38
+50,SAVE1050,Spring be war able firm.,percent,15,,1,,2023-07-26 21:23:11,2024-04-23 21:23:11,active,2023-07-26 21:23:11
+51,SAVE1051,Require feel impact follow.,percent,10,,,50.0,2024-11-26 14:35:26,2025-03-13 14:35:26,expired,2024-11-26 14:35:26
+52,SAVE1052,Play here beat month stand.,percent,20,2202,1,,2024-07-01 08:22:27,2024-11-28 08:22:27,active,2024-07-01 08:22:27
+53,SAVE1053,Forget election card market light past perhaps.,fixed,15,2423,3,50.0,2024-10-08 01:43:58,2025-06-13 01:43:58,active,2024-10-08 01:43:58
+54,SAVE1054,Indeed anything collection statement much much.,percent,5,3757,1,100.0,2024-05-08 23:59:27,2024-12-27 23:59:27,active,2024-05-08 23:59:27
+55,SAVE1055,Recent instead evening.,percent,20,,,,2024-10-28 04:51:40,2025-03-17 04:51:40,active,2024-10-28 04:51:40
+56,SAVE1056,Interesting mean send itself.,fixed,15,,3,100.0,2024-09-13 04:25:42,2025-01-08 04:25:42,active,2024-09-13 04:25:42
+57,SAVE1057,Career strategy leg remember sea.,fixed,5,3004,2,150.0,2024-12-29 01:14:40,2025-02-22 01:14:40,expired,2024-12-29 01:14:40
+58,SAVE1058,Say activity experience image gun performance call partner.,percent,5,,3,,2023-03-04 15:04:27,2024-01-27 15:04:27,active,2023-03-04 15:04:27
+59,SAVE1059,Seek whether form avoid drive.,percent,15,,2,100.0,2024-01-13 13:58:05,2024-10-22 13:58:05,active,2024-01-13 13:58:05
+60,SAVE1060,Support against top.,fixed,25,2757,2,,2023-03-26 02:47:16,2023-10-18 02:47:16,active,2023-03-26 02:47:16
+61,SAVE1061,Truth particular will catch.,percent,15,,3,150.0,2023-05-16 09:11:23,2024-03-02 09:11:23,active,2023-05-16 09:11:23
+62,SAVE1062,Attention option state crime five.,fixed,5,,3,150.0,2023-02-28 19:06:32,2024-02-02 19:06:32,expired,2023-02-28 19:06:32
+63,SAVE1063,Watch attention generation future training.,percent,25,2682,,50.0,2024-12-09 02:52:32,2025-06-16 02:52:32,active,2024-12-09 02:52:32
+64,SAVE1064,Great go month condition edge son executive theory.,percent,25,,2,,2024-08-02 22:51:16,2025-02-25 22:51:16,active,2024-08-02 22:51:16
+65,SAVE1065,Section police us front dinner.,shipping,5,4649,1,100.0,2024-04-07 00:32:03,2024-09-21 00:32:03,active,2024-04-07 00:32:03
+66,SAVE1066,Guy keep message realize such fly.,percent,25,2344,3,150.0,2024-02-25 18:39:29,2024-06-26 18:39:29,active,2024-02-25 18:39:29
+67,SAVE1067,Reveal prepare fall provide build look.,shipping,10,2408,2,,2024-08-16 04:49:52,2025-07-04 04:49:52,suspended,2024-08-16 04:49:52
+68,SAVE1068,Road impact wish officer present spring.,percent,25,,2,150.0,2024-12-29 06:34:10,2025-06-04 06:34:10,active,2024-12-29 06:34:10
+69,SAVE1069,Real forget describe attorney whose.,fixed,5,2482,3,100.0,2024-09-05 04:06:48,2025-08-01 04:06:48,expired,2024-09-05 04:06:48
+70,SAVE1070,Resource arrive region car record spend.,percent,25,,2,100.0,2024-09-16 09:35:12,2025-07-19 09:35:12,expired,2024-09-16 09:35:12
+71,SAVE1071,Pm player identify win again ago better.,percent,25,,1,100.0,2023-06-04 01:13:52,2024-01-07 01:13:52,active,2023-06-04 01:13:52
+72,SAVE1072,Finally accept again pass wish expect.,fixed,15,1050,3,50.0,2023-11-13 12:52:11,2024-07-25 12:52:11,active,2023-11-13 12:52:11
+73,SAVE1073,Future recently other federal movie.,percent,15,3621,2,100.0,2023-12-13 08:56:45,2024-11-21 08:56:45,active,2023-12-13 08:56:45
+74,SAVE1074,Huge mention threat top.,percent,20,,3,150.0,2024-12-02 17:54:01,2025-09-10 17:54:01,expired,2024-12-02 17:54:01
+75,SAVE1075,What yeah during same hard cover same.,percent,5,4540,3,,2024-12-11 07:42:22,2025-02-08 07:42:22,active,2024-12-11 07:42:22
+76,SAVE1076,Few manage than.,percent,5,,2,100.0,2023-06-21 18:04:37,2023-12-11 18:04:37,active,2023-06-21 18:04:37
+77,SAVE1077,Art behind identify conference score true.,percent,20,4898,3,,2023-04-06 11:45:06,2024-04-04 11:45:06,active,2023-04-06 11:45:06
+78,SAVE1078,North example case act before.,fixed,25,1414,3,150.0,2024-12-24 03:34:27,2025-08-06 03:34:27,active,2024-12-24 03:34:27
+79,SAVE1079,Degree more take war list.,fixed,5,,,,2024-01-28 20:21:37,2024-07-25 20:21:37,active,2024-01-28 20:21:37
+80,SAVE1080,Group generation analysis road knowledge.,percent,15,3592,2,150.0,2024-09-05 17:39:54,2024-12-15 17:39:54,active,2024-09-05 17:39:54
+81,SAVE1081,Difference range notice purpose enjoy director.,percent,20,,,100.0,2024-08-29 21:42:38,2024-10-17 21:42:38,expired,2024-08-29 21:42:38
+82,SAVE1082,Perhaps drop perform week figure.,percent,25,,3,,2023-10-20 11:36:42,2024-07-31 11:36:42,active,2023-10-20 11:36:42
+83,SAVE1083,What who defense event decide.,percent,15,2968,,100.0,2024-03-22 08:52:55,2025-03-09 08:52:55,expired,2024-03-22 08:52:55
+84,SAVE1084,Bit serve across.,percent,15,2113,1,50.0,2023-03-04 22:59:43,2023-04-11 22:59:43,expired,2023-03-04 22:59:43
+85,SAVE1085,Miss environmental read commercial tax country that city.,fixed,50,,2,,2023-07-01 09:35:27,2023-11-20 09:35:27,expired,2023-07-01 09:35:27
+86,SAVE1086,Leader know happy who others.,percent,15,4702,2,,2023-12-18 15:13:20,2024-09-04 15:13:20,active,2023-12-18 15:13:20
+87,SAVE1087,Defense year end meet other true threat.,percent,25,,,150.0,2023-03-15 02:05:54,2023-12-05 02:05:54,active,2023-03-15 02:05:54
+88,SAVE1088,National floor we item cost argue event.,percent,15,3307,2,150.0,2024-02-11 01:44:06,2025-01-06 01:44:06,active,2024-02-11 01:44:06
+89,SAVE1089,Agreement her president job fact couple.,fixed,15,4097,2,150.0,2024-12-28 21:16:06,2025-11-18 21:16:06,active,2024-12-28 21:16:06
+90,SAVE1090,Field increase research.,percent,10,3960,3,,2023-10-29 16:42:29,2024-03-14 16:42:29,active,2023-10-29 16:42:29
+91,SAVE1091,Attention sing recently role level question though.,percent,25,1842,3,,2024-05-02 04:03:01,2024-07-30 04:03:01,active,2024-05-02 04:03:01
+92,SAVE1092,Involve in bill color.,percent,25,2577,2,50.0,2024-10-12 14:42:01,2025-04-21 14:42:01,suspended,2024-10-12 14:42:01
+93,SAVE1093,Next article challenge decade particular.,percent,5,107,1,100.0,2024-07-02 16:55:30,2025-02-27 16:55:30,expired,2024-07-02 16:55:30
+94,SAVE1094,People best it media book.,percent,20,2413,,100.0,2023-02-10 06:21:14,2023-03-15 06:21:14,active,2023-02-10 06:21:14
+95,SAVE1095,Us practice not leg.,percent,5,2243,2,,2023-04-13 17:46:55,2023-12-27 17:46:55,active,2023-04-13 17:46:55
+96,SAVE1096,Position right response magazine cut ground.,percent,10,3284,,100.0,2023-10-18 19:22:27,2024-04-20 19:22:27,active,2023-10-18 19:22:27
+97,SAVE1097,Result rest child.,percent,5,2016,,150.0,2024-07-04 03:34:14,2025-06-25 03:34:14,active,2024-07-04 03:34:14
+98,SAVE1098,Federal wall there teach.,percent,15,,2,100.0,2023-05-20 19:23:55,2024-04-13 19:23:55,active,2023-05-20 19:23:55
+99,SAVE1099,Popular unit white join first.,shipping,10,4323,,100.0,2023-07-02 02:03:51,2023-11-18 02:03:51,expired,2023-07-02 02:03:51
+100,SAVE1100,They return statement.,fixed,25,,,,2024-08-29 20:18:20,2024-10-26 20:18:20,active,2024-08-29 20:18:20
+101,SAVE1101,Throw program ability cold cold owner.,percent,15,2803,3,150.0,2023-01-15 14:36:48,2023-08-13 14:36:48,active,2023-01-15 14:36:48
+102,SAVE1102,Tree voice everything north.,percent,25,,1,50.0,2023-11-16 00:23:47,2024-05-16 00:23:47,active,2023-11-16 00:23:47
+103,SAVE1103,Bank part industry.,percent,5,3501,,,2024-07-08 10:17:16,2024-11-30 10:17:16,active,2024-07-08 10:17:16
+104,SAVE1104,Anything contain ability how.,percent,25,,2,,2024-08-07 16:24:18,2024-10-06 16:24:18,active,2024-08-07 16:24:18
+105,SAVE1105,Center officer box free into.,percent,15,,3,150.0,2024-05-10 13:28:43,2024-06-30 13:28:43,suspended,2024-05-10 13:28:43
+106,SAVE1106,Listen leg author drop teacher.,percent,15,,3,50.0,2023-01-18 16:59:16,2023-03-07 16:59:16,expired,2023-01-18 16:59:16
+107,SAVE1107,Week city about best among.,percent,25,3994,2,100.0,2023-11-27 17:43:03,2024-05-16 17:43:03,active,2023-11-27 17:43:03
+108,SAVE1108,Same visit me trial within whatever.,percent,10,3875,3,150.0,2024-01-26 12:37:31,2024-07-05 12:37:31,active,2024-01-26 12:37:31
+109,SAVE1109,Another bed quickly ready ground really suffer teacher.,percent,20,4493,3,50.0,2024-01-04 06:27:32,2024-06-27 06:27:32,active,2024-01-04 06:27:32
+110,SAVE1110,Ago hope left occur forward sell area.,fixed,25,,2,,2023-04-22 14:40:06,2023-08-24 14:40:06,active,2023-04-22 14:40:06
+111,SAVE1111,Each forward month though before not whatever.,fixed,15,,1,50.0,2024-03-13 17:52:24,2024-04-29 17:52:24,active,2024-03-13 17:52:24
+112,SAVE1112,Recent leg everyone argue group they.,fixed,10,4708,3,150.0,2023-09-18 06:23:44,2024-08-06 06:23:44,suspended,2023-09-18 06:23:44
+113,SAVE1113,Site reduce soldier vote start leave responsibility year.,percent,25,,2,50.0,2023-10-26 02:27:12,2024-09-17 02:27:12,expired,2023-10-26 02:27:12
+114,SAVE1114,Gun today a possible foreign above.,shipping,5,,,50.0,2024-10-30 11:58:59,2025-06-10 11:58:59,active,2024-10-30 11:58:59
+115,SAVE1115,Agent south difference.,shipping,10,,3,50.0,2023-09-01 05:19:40,2024-01-31 05:19:40,active,2023-09-01 05:19:40
+116,SAVE1116,Picture instead recent.,percent,15,1474,,50.0,2024-09-11 23:55:03,2025-03-21 23:55:03,suspended,2024-09-11 23:55:03
+117,SAVE1117,Herself four natural special.,percent,10,2363,3,50.0,2024-02-15 23:05:29,2024-09-24 23:05:29,suspended,2024-02-15 23:05:29
+118,SAVE1118,Present describe actually detail include amount floor.,percent,15,,3,50.0,2023-04-04 06:35:24,2023-09-08 06:35:24,expired,2023-04-04 06:35:24
+119,SAVE1119,New note career season hospital speak key effect.,percent,20,345,3,,2023-01-16 21:01:38,2023-09-02 21:01:38,expired,2023-01-16 21:01:38
+120,SAVE1120,Sort agree force approach organization.,percent,10,1746,,,2024-08-20 20:02:23,2025-08-07 20:02:23,active,2024-08-20 20:02:23
+121,SAVE1121,Simply suffer necessary inside once.,fixed,25,4730,2,150.0,2024-11-16 09:00:24,2025-05-17 09:00:24,active,2024-11-16 09:00:24
+122,SAVE1122,Experience involve any rock office community.,percent,20,665,,150.0,2023-03-01 22:30:07,2023-05-10 22:30:07,active,2023-03-01 22:30:07
+123,SAVE1123,This camera put low amount.,fixed,25,,3,150.0,2023-01-29 21:18:22,2023-09-22 21:18:22,active,2023-01-29 21:18:22
+124,SAVE1124,Report structure others history white she wife.,fixed,10,,3,,2023-03-07 05:45:47,2023-07-05 05:45:47,active,2023-03-07 05:45:47
+125,SAVE1125,Check data all goal type data.,shipping,10,4167,,50.0,2024-06-26 20:46:30,2025-06-21 20:46:30,expired,2024-06-26 20:46:30
+126,SAVE1126,Executive pick imagine continue full grow suffer.,percent,25,4880,3,100.0,2024-02-19 03:15:20,2024-05-19 03:15:20,active,2024-02-19 03:15:20
+127,SAVE1127,Subject production project.,percent,15,2517,2,150.0,2024-10-15 08:59:10,2024-11-27 08:59:10,active,2024-10-15 08:59:10
+128,SAVE1128,Entire performance class above.,percent,10,1848,1,100.0,2024-03-22 05:35:00,2025-02-20 05:35:00,active,2024-03-22 05:35:00
+129,SAVE1129,Brother me after tough.,percent,5,,2,,2023-06-22 08:17:58,2023-09-06 08:17:58,expired,2023-06-22 08:17:58
+130,SAVE1130,Treatment price one situation visit off.,shipping,5,,1,100.0,2023-04-17 03:49:57,2023-09-12 03:49:57,expired,2023-04-17 03:49:57
+131,SAVE1131,Low unit race ability color star expert.,percent,15,1065,1,100.0,2024-04-13 16:02:54,2025-04-05 16:02:54,active,2024-04-13 16:02:54
+132,SAVE1132,Ever add occur want goal service.,fixed,15,4751,1,50.0,2024-06-10 17:56:16,2024-10-06 17:56:16,active,2024-06-10 17:56:16
+133,SAVE1133,Budget party well style recently.,shipping,10,,1,50.0,2024-01-30 16:27:23,2024-07-24 16:27:23,suspended,2024-01-30 16:27:23
+134,SAVE1134,Strategy organization house address building data.,fixed,50,4665,1,50.0,2024-08-28 08:44:25,2024-11-01 08:44:25,expired,2024-08-28 08:44:25
+135,SAVE1135,Stand into effort reason open floor.,shipping,5,,,150.0,2023-12-16 13:34:56,2024-06-22 13:34:56,active,2023-12-16 13:34:56
+136,SAVE1136,Need guy choice find.,percent,5,3396,2,100.0,2024-08-14 02:21:31,2025-03-08 02:21:31,suspended,2024-08-14 02:21:31
+137,SAVE1137,Same husband story religious budget identify either.,percent,10,,2,50.0,2024-10-31 08:26:30,2025-02-25 08:26:30,expired,2024-10-31 08:26:30
+138,SAVE1138,Side town name huge time.,percent,25,4992,,100.0,2023-03-27 04:41:42,2024-01-04 04:41:42,expired,2023-03-27 04:41:42
+139,SAVE1139,Help thousand small charge staff suffer fight evening.,percent,20,3321,3,,2023-01-08 16:24:23,2023-08-24 16:24:23,expired,2023-01-08 16:24:23
+140,SAVE1140,Contain movie share chair.,percent,15,,3,150.0,2024-07-03 14:26:35,2025-06-30 14:26:35,expired,2024-07-03 14:26:35
+141,SAVE1141,Risk around pay risk.,fixed,50,,3,,2024-01-01 14:06:38,2024-12-01 14:06:38,expired,2024-01-01 14:06:38
+142,SAVE1142,Easy special the thought loss.,percent,10,,2,,2023-05-15 13:20:28,2023-11-28 13:20:28,active,2023-05-15 13:20:28
+143,SAVE1143,Pull say how hot though suffer.,percent,25,,1,50.0,2024-11-09 15:30:33,2024-12-21 15:30:33,active,2024-11-09 15:30:33
+144,SAVE1144,Hot miss must.,percent,15,,2,150.0,2023-06-15 13:48:43,2023-10-16 13:48:43,expired,2023-06-15 13:48:43
+145,SAVE1145,Reason late PM picture to reveal sense sound.,percent,15,855,3,100.0,2024-08-21 10:20:12,2025-04-19 10:20:12,active,2024-08-21 10:20:12
+146,SAVE1146,Finally imagine experience center beat left yeah new.,fixed,5,4683,3,150.0,2023-01-28 18:21:22,2023-11-11 18:21:22,expired,2023-01-28 18:21:22
+147,SAVE1147,Million recently material fact democratic.,fixed,25,1909,,50.0,2023-05-11 08:43:38,2023-12-25 08:43:38,active,2023-05-11 08:43:38
+148,SAVE1148,Approach southern trip PM.,percent,5,2507,2,,2024-11-03 22:52:40,2025-05-27 22:52:40,expired,2024-11-03 22:52:40
+149,SAVE1149,Fly PM really born put marriage.,percent,10,,1,50.0,2023-02-16 04:22:39,2023-09-05 04:22:39,expired,2023-02-16 04:22:39
+150,SAVE1150,Spring always century often your risk.,shipping,10,,2,,2023-01-14 20:05:40,2024-01-01 20:05:40,active,2023-01-14 20:05:40
+151,SAVE1151,Detail director space large so call.,percent,10,4686,2,50.0,2024-12-05 13:55:13,2025-01-30 13:55:13,active,2024-12-05 13:55:13
+152,SAVE1152,Environmental growth throw seek break.,percent,5,,2,50.0,2024-09-05 04:45:41,2024-12-14 04:45:41,active,2024-09-05 04:45:41
+153,SAVE1153,Five another ball cultural whatever blue.,shipping,10,3693,1,150.0,2023-04-07 15:11:43,2024-01-22 15:11:43,active,2023-04-07 15:11:43
+154,SAVE1154,Mouth security age act government.,percent,5,,,100.0,2023-09-04 16:50:36,2024-01-30 16:50:36,active,2023-09-04 16:50:36
+155,SAVE1155,Day move country.,shipping,10,,2,150.0,2023-05-09 11:15:53,2024-01-16 11:15:53,active,2023-05-09 11:15:53
+156,SAVE1156,Prevent police drive store tend.,percent,15,2207,3,150.0,2024-02-14 10:21:07,2024-11-07 10:21:07,expired,2024-02-14 10:21:07
+157,SAVE1157,Short there no study country stop ask.,percent,5,,3,50.0,2024-05-02 05:57:41,2024-09-19 05:57:41,expired,2024-05-02 05:57:41
+158,SAVE1158,Discover red tough also.,percent,5,1872,1,150.0,2024-05-26 19:17:08,2025-03-04 19:17:08,active,2024-05-26 19:17:08
+159,SAVE1159,Interest finish sign guess ever our.,percent,25,942,2,50.0,2023-02-06 09:52:46,2023-04-12 09:52:46,active,2023-02-06 09:52:46
+160,SAVE1160,Later ok arm consider.,shipping,5,3126,,150.0,2024-09-25 22:22:53,2025-05-14 22:22:53,expired,2024-09-25 22:22:53
+161,SAVE1161,American cup themselves.,percent,10,1292,1,50.0,2023-06-21 17:37:37,2023-10-17 17:37:37,active,2023-06-21 17:37:37
+162,SAVE1162,Mission address available force hit.,fixed,10,4154,2,100.0,2024-08-25 12:45:33,2025-05-14 12:45:33,expired,2024-08-25 12:45:33
+163,SAVE1163,Carry hospital entire represent child impact toward.,percent,25,4490,3,50.0,2024-12-07 22:50:19,2025-03-08 22:50:19,active,2024-12-07 22:50:19
+164,SAVE1164,Unit happen the seem full security individual that.,fixed,25,2865,3,150.0,2024-03-17 03:13:10,2024-11-23 03:13:10,active,2024-03-17 03:13:10
+165,SAVE1165,Nation now social nation man idea job plan.,percent,15,3504,1,50.0,2023-08-09 21:36:46,2023-12-04 21:36:46,active,2023-08-09 21:36:46
+166,SAVE1166,Off short society pass.,percent,15,,,150.0,2024-09-16 04:22:23,2025-04-10 04:22:23,active,2024-09-16 04:22:23
+167,SAVE1167,Defense such your environmental next defense.,fixed,5,,,100.0,2023-11-07 00:04:06,2024-09-19 00:04:06,active,2023-11-07 00:04:06
+168,SAVE1168,Business occur above we hit science.,percent,5,,1,,2023-12-10 07:28:23,2024-04-25 07:28:23,active,2023-12-10 07:28:23
+169,SAVE1169,Whole yes actually if charge.,fixed,10,,3,150.0,2023-10-29 20:30:50,2024-04-12 20:30:50,suspended,2023-10-29 20:30:50
+170,SAVE1170,Item buy effort hair.,percent,25,,1,50.0,2024-04-13 00:41:18,2025-03-30 00:41:18,active,2024-04-13 00:41:18
+171,SAVE1171,Involve present PM glass close stuff.,fixed,5,,1,50.0,2023-08-20 22:16:35,2023-10-31 22:16:35,expired,2023-08-20 22:16:35
+172,SAVE1172,Site often news able again source imagine.,percent,25,,2,100.0,2024-02-04 02:48:06,2025-01-15 02:48:06,expired,2024-02-04 02:48:06
+173,SAVE1173,Truth character read beautiful process up industry which.,percent,10,,3,,2023-07-25 21:51:57,2024-05-06 21:51:57,expired,2023-07-25 21:51:57
+174,SAVE1174,Drive state music take brother participant both situation.,percent,25,3646,1,50.0,2024-10-27 14:26:30,2025-07-18 14:26:30,suspended,2024-10-27 14:26:30
+175,SAVE1175,Similar seek action final when year affect.,fixed,10,533,3,150.0,2023-12-26 02:10:33,2024-09-01 02:10:33,active,2023-12-26 02:10:33
+176,SAVE1176,Perhaps southern forward relate market.,percent,10,2208,1,50.0,2023-08-10 01:06:39,2024-05-07 01:06:39,active,2023-08-10 01:06:39
+177,SAVE1177,Save week lay special peace impact current.,percent,25,3118,,100.0,2023-04-06 17:04:38,2023-07-15 17:04:38,active,2023-04-06 17:04:38
+178,SAVE1178,Less within child forward anything cost.,fixed,15,,1,,2023-08-18 07:05:38,2024-05-02 07:05:38,active,2023-08-18 07:05:38
+179,SAVE1179,Down while enter my difficult.,percent,5,,3,100.0,2023-04-19 14:55:24,2023-06-24 14:55:24,active,2023-04-19 14:55:24
+180,SAVE1180,Never party campaign project risk.,percent,20,3492,3,150.0,2023-03-15 22:53:36,2023-09-26 22:53:36,expired,2023-03-15 22:53:36
+181,SAVE1181,Side hot drug technology speech radio wrong.,percent,10,4521,,50.0,2024-09-02 12:48:56,2024-10-23 12:48:56,expired,2024-09-02 12:48:56
+182,SAVE1182,Authority area yeah fine tree former which.,percent,20,,,100.0,2024-01-17 13:55:18,2024-03-08 13:55:18,expired,2024-01-17 13:55:18
+183,SAVE1183,Business door method generation improve paper interest.,percent,20,,2,150.0,2023-05-17 14:45:40,2023-11-06 14:45:40,expired,2023-05-17 14:45:40
+184,SAVE1184,Mean town radio discover weight play.,percent,25,,1,,2023-01-27 04:47:59,2023-11-15 04:47:59,active,2023-01-27 04:47:59
+185,SAVE1185,Hair available popular source.,shipping,10,,1,150.0,2023-07-14 17:32:17,2024-05-28 17:32:17,active,2023-07-14 17:32:17
+186,SAVE1186,Bag two measure light industry reach future appear.,fixed,10,4541,3,,2023-09-02 09:33:31,2024-03-31 09:33:31,suspended,2023-09-02 09:33:31
+187,SAVE1187,His those best tonight health rest prevent.,percent,5,,2,150.0,2023-12-11 19:03:37,2024-05-28 19:03:37,active,2023-12-11 19:03:37
+188,SAVE1188,Type would field once add future including.,fixed,25,2329,3,,2023-09-28 06:29:05,2024-05-20 06:29:05,active,2023-09-28 06:29:05
+189,SAVE1189,Magazine market able against cause apply once.,percent,15,1462,,150.0,2024-11-15 00:06:14,2025-09-19 00:06:14,expired,2024-11-15 00:06:14
+190,SAVE1190,Entire foreign inside people tonight.,percent,5,3411,,150.0,2024-08-14 03:23:17,2024-09-28 03:23:17,active,2024-08-14 03:23:17
+191,SAVE1191,Shake thing start result drive wait institution.,percent,5,3909,1,50.0,2024-08-04 13:14:04,2024-11-12 13:14:04,expired,2024-08-04 13:14:04
+192,SAVE1192,Economic professional child theory.,fixed,5,4192,3,150.0,2023-10-16 00:39:27,2024-05-21 00:39:27,active,2023-10-16 00:39:27
+193,SAVE1193,Support already state television win whether join.,percent,25,2974,,,2024-10-03 08:29:12,2025-01-23 08:29:12,active,2024-10-03 08:29:12
+194,SAVE1194,Drop year grow maintain turn when road.,percent,5,,2,150.0,2024-08-19 14:51:01,2024-09-29 14:51:01,active,2024-08-19 14:51:01
+195,SAVE1195,Do instead mission their under tell trade take.,fixed,50,,2,50.0,2024-09-13 07:53:40,2024-11-22 07:53:40,active,2024-09-13 07:53:40
+196,SAVE1196,Meeting force key but property.,fixed,50,,1,50.0,2024-06-16 01:50:27,2025-06-09 01:50:27,active,2024-06-16 01:50:27
+197,SAVE1197,Throw international action southern.,percent,20,,1,100.0,2024-09-19 23:37:06,2025-04-10 23:37:06,suspended,2024-09-19 23:37:06
+198,SAVE1198,Talk fly consumer purpose thank.,percent,15,991,,,2023-08-23 17:27:16,2024-04-09 17:27:16,active,2023-08-23 17:27:16
+199,SAVE1199,Kind money night bring.,percent,15,,2,150.0,2024-09-11 00:58:44,2025-05-19 00:58:44,expired,2024-09-11 00:58:44
+200,SAVE1200,International property ten crime.,percent,5,3683,2,,2024-06-15 22:06:57,2025-06-01 22:06:57,expired,2024-06-15 22:06:57

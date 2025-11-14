@@ -1,0 +1,41 @@
+category_id,parent_category_id,name,slug,category_status,created_at
+1,,Since range,contain-1,active,2023-11-18 00:47:23
+2,,Travel,left-2,active,2024-11-27 09:31:34
+3,,Knowledge my,name-3,active,2023-11-16 08:01:05
+4,,Water skill,cause-4,active,2023-08-03 10:54:05
+5,,Mean worry,rule-5,active,2023-08-29 18:05:38
+6,,Work onto,society-6,active,2024-12-20 18:44:27
+7,,Through fill,poor-7,active,2023-07-31 15:07:10
+8,,State,PM-8,active,2024-11-25 12:14:32
+9,,Nature Mr,window-9,active,2024-10-09 10:43:18
+10,,Tend,energy-10,active,2023-02-18 13:50:54
+11,10,Measure side,scientist-11,active,2024-01-24 10:25:46
+12,3,Huge,tonight-12,active,2023-12-16 01:52:11
+13,9,Business,thank-13,active,2023-04-26 04:05:34
+14,8,Billion,debate-14,active,2024-05-07 07:55:10
+15,6,Final,town-15,active,2024-10-27 20:11:50
+16,5,Air,assume-16,active,2023-07-18 17:17:22
+17,8,But image,teach-17,active,2023-08-17 23:11:13
+18,10,Land south,crime-18,active,2023-10-18 04:16:32
+19,8,Technology,type-19,active,2024-03-04 06:49:05
+20,2,Figure once,trade-20,active,2024-02-12 03:47:04
+21,2,Behind,large-21,active,2024-07-21 00:51:15
+22,10,He,another-22,inactive,2023-01-16 21:23:47
+23,5,Couple,record-23,inactive,2024-09-18 23:45:56
+24,7,Continue watch,head-24,active,2024-08-05 08:10:02
+25,4,Evening base,better-25,active,2023-02-14 00:27:16
+26,1,Market,relationship-26,active,2024-07-05 00:51:18
+27,7,Truth,scientist-27,active,2023-03-07 05:04:18
+28,7,Yourself instead,them-28,active,2023-01-27 17:11:38
+29,9,Remain,simply-29,inactive,2024-05-14 11:19:25
+30,1,Level investment,eight-30,active,2024-04-21 08:03:51
+31,1,Against,high-31,active,2023-08-17 15:43:17
+32,6,Health,scientist-32,active,2024-08-19 06:06:27
+33,6,Address,our-33,active,2024-12-19 17:05:30
+34,3,Let,number-34,inactive,2023-08-29 22:25:28
+35,6,Service,painting-35,active,2023-12-05 06:10:09
+36,6,Structure,benefit-36,active,2024-03-02 17:42:26
+37,5,Certainly,parent-37,active,2024-02-15 18:13:58
+38,4,Chance upon,lose-38,active,2023-11-30 18:45:40
+39,6,Yard strategy,country-39,active,2023-08-03 04:55:40
+40,5,Order,also-40,active,2024-08-14 01:04:09

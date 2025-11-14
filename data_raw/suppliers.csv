@@ -1,0 +1,51 @@
+supplier_id,name,contact_email,contact_phone,address,supplier_status,created_at
+1,Brown-Mendez Supply,maddenphilip@rose.org,001-682-835-0292x43301,"12723 Emily Underpass, East Andrewfort, AS 01710",active,2023-10-10 02:41:13
+2,Young PLC Supply,andrewmontgomery@thompson-ramos.com,925-472-1038,"USNV Howard, FPO AP 81072",active,2024-06-16 00:29:49
+3,Mathews-Mendez Supply,joe57@miller.com,(680)970-2892x875,"Unit 6815 Box 1769, DPO AA 07147",active,2023-11-15 10:24:07
+4,Scott Group Supply,kaitlyn28@anderson.com,546-502-2705,"8535 Rachel Lake, Flemingberg, TX 98921",active,2024-05-16 08:24:13
+5,"Howard, Collins and Fowler Supply",geoffrey04@smith.net,949-375-0452x742,"62145 Fleming Wells, New Ashley, NE 41400",active,2023-09-02 13:50:56
+6,Tran-Martinez Supply,jessica97@anderson.net,(244)968-9017x0493,"0224 Watts Mission Apt. 995, New Michellefort, SD 98108",active,2023-04-27 08:51:16
+7,"Hernandez, Castaneda and Webb Supply",paige36@diaz.com,385-273-3153x4534,"950 Courtney Mountains, Antoniofurt, GA 45966",active,2024-06-25 03:57:40
+8,Hunter-Vance Supply,aaronbrown@reese.com,(865)519-1818x6573,"981 Ballard Tunnel Suite 297, West Ashleychester, KS 12329",active,2024-07-27 09:34:35
+9,"Steele, Navarro and Johnson Supply",tpope@santiago-conrad.com,+1-841-263-7032x861,"1023 Melanie Falls Apt. 749, Jessehaven, WV 23865",active,2023-01-19 15:06:46
+10,Martinez and Sons Supply,andersenshirley@thomas-stanton.biz,268.306.0614x29971,"90872 Avila Streets, North Carrieport, WI 26260",active,2024-08-05 05:49:44
+11,Bonilla LLC Supply,pittstiffany@thomas-malone.com,838-635-7223x76806,"Unit 5035 Box 3680, DPO AE 74354",active,2023-06-27 21:38:45
+12,"Elliott, Kennedy and Gay Supply",michael30@heath.com,001-587-961-0831,"65039 Fowler Station Suite 917, Westburgh, SC 36740",active,2023-03-23 10:35:09
+13,Mccoy LLC Supply,sbishop@farley-payne.info,+1-903-563-5581x39758,"3842 William Path Apt. 561, Lake David, OR 37379",active,2023-03-27 16:48:39
+14,Washington Group Supply,justinmay@soto.net,001-427-710-1812x8560,"USS Hayes, FPO AE 83840",suspended,2024-01-07 17:08:08
+15,Wood-Gomez Supply,leslieriley@green.com,(234)649-1053x21133,"34217 Jordan Knoll, Patriciafurt, KS 57419",active,2024-09-28 14:42:21
+16,Turner PLC Supply,dominiquesanders@bradley-aguilar.com,6806958978,"591 Day View, Lake Robinville, AZ 30688",active,2024-08-28 02:57:11
+17,Hoffman-Christian Supply,awest@fowler.com,+1-409-503-6957x5592,"3058 Kline Corner Apt. 675, Port Jason, IL 78145",active,2023-05-06 04:20:48
+18,Bishop Inc Supply,ohaley@hughes.info,001-572-661-1961,"9798 Lisa Lock Apt. 727, Johnsonburgh, GA 67107",active,2023-03-22 05:12:28
+19,"Bailey, Harris and Beck Supply",colemanandrew@banks-roman.org,355.760.8578x7895,"2147 Gary Ways Suite 957, South Carl, GA 00933",active,2023-04-01 20:01:43
+20,Roman-Taylor Supply,youngkelli@holmes.net,820.585.1997,"PSC 6603, Box 4685, APO AP 05285",active,2023-02-28 00:27:21
+21,"Smith, Horton and Barrera Supply",dwayne51@jimenez.com,384.510.7335x63308,"9124 Mason Road, South Jenniferside, NM 48598",suspended,2024-12-06 05:20:18
+22,Nelson-Heath Supply,robert49@valdez.com,001-579-722-5813,"125 Swanson Glens, North Dianeburgh, AS 63518",active,2023-12-21 15:46:11
+23,"Serrano, Lyons and Suarez Supply",copelanddeborah@russell.biz,524.835.1655x9011,"66871 Wesley Extension Apt. 655, Port Stevenville, NH 21157",active,2024-12-14 09:13:30
+24,Gomez-Liu Supply,michael02@glover-glass.com,396.785.3065x65719,"1354 Sandra Cove Apt. 674, Thomasfort, NJ 55197",active,2023-03-11 10:32:07
+25,"Young, Cardenas and Crawford Supply",cynthiawilliamson@collier.com,452.936.3060,"48302 Jordan Square Apt. 906, West Joseview, DC 24067",active,2024-12-28 00:03:28
+26,"Henry, Freeman and Hudson Supply",kallen@sims.com,467-517-9655,"62829 Susan Lakes, East Brittany, MO 71638",active,2024-12-30 13:03:50
+27,Cook and Sons Supply,ashley62@valdez-sanchez.biz,001-344-738-5827x659,"391 Stanley Rapids, Langfort, CT 83966",active,2023-03-12 18:20:34
+28,"Huff, Sampson and Martin Supply",qjones@montgomery.net,(338)786-7013,"76834 Bernard Ridge, Erikport, NH 25868",active,2024-03-08 09:56:11
+29,"Fleming, Guerra and Johnson Supply",lewisjason@booker.info,592.766.4931x7998,"117 Deborah Center, Port Alexander, MN 42029",suspended,2023-06-21 02:20:23
+30,Brown-Bolton Supply,amandajenkins@brandt.com,001-555-300-6096x94022,"16845 Jensen Parks Suite 464, Lake Tammystad, KS 92919",active,2024-05-29 01:02:15
+31,Johnson and Sons Supply,uwilcox@jones.com,+1-802-840-7979x43102,"52478 Keith Heights, Whitakerville, PR 03194",active,2024-12-30 04:15:07
+32,"Shields, Williams and Swanson Supply",webstermelissa@webb-brooks.com,760-262-9544x896,"25660 Evans Course Apt. 588, Brendafurt, VA 05772",active,2024-04-24 20:32:37
+33,Blankenship and Sons Supply,sarah26@hernandez-carroll.biz,001-404-567-7362x1004,"7283 Christopher Flat, Port Annette, IL 50769",active,2024-06-07 04:15:18
+34,Gordon Group Supply,nlawrence@stephens.com,828.798.0727,"389 Carter Drive, East Robert, NJ 72326",active,2023-10-08 21:20:06
+35,Sheppard Inc Supply,ejohnson@hodge.com,+1-523-918-5275x72778,"79332 David Roads Apt. 184, Hillborough, AZ 53424",suspended,2024-06-20 09:07:16
+36,Bautista Group Supply,qjohnson@houston.com,976-720-4332x8669,"12190 Harris Falls Suite 489, North Jamesberg, UT 52012",active,2023-10-03 00:44:26
+37,"Page, Wallace and Hernandez Supply",bendersamuel@simmons.net,+1-806-484-7569x92647,"7842 Rebecca Crest Apt. 051, Michaelborough, MN 92793",suspended,2024-10-10 07:53:17
+38,"Garrett, Brooks and Holden Supply",gleblanc@villegas.com,813-691-4026x76462,"971 Andrea Port Suite 009, South Sharonport, VA 35579",active,2023-09-01 09:58:00
+39,Walsh-Wagner Supply,timothy09@king.com,(663)719-0820x9984,"6631 Lopez Loaf Apt. 644, Edwardsmouth, OH 10467",suspended,2023-02-15 07:48:14
+40,Barker Ltd Supply,andersonelijah@wells.com,(462)371-3354,"210 Marc Bypass, Marcusborough, NJ 81615",suspended,2023-05-10 08:22:06
+41,Coleman Group Supply,lhawkins@manning.biz,+1-906-829-8959x033,"563 Patricia Road Apt. 346, Kimberlyberg, WI 88515",active,2024-04-11 16:55:48
+42,"Davis, Davidson and Collins Supply",valerielevine@jones.net,3503548275,"04096 Mccall Curve Suite 954, Hornebury, VI 83855",active,2023-10-02 07:43:45
+43,Cantrell-Hernandez Supply,ballsylvia@garcia.com,559-545-8732x58165,"1486 Linda Curve Suite 630, Brownport, ID 91279",active,2023-06-26 11:00:00
+44,George-Brown Supply,tabithamartin@wall.biz,370-881-2272,"188 Ashley Hills, North Jamie, KY 79109",suspended,2024-10-21 20:36:07
+45,"Luna, Yang and Williams Supply",mrichardson@fuller-gomez.com,608.802.8858x3715,"007 Davis Ports Apt. 460, Port Brentview, OK 91949",active,2024-01-20 15:05:53
+46,Gallagher Group Supply,carl27@knox.info,2408636784,"8891 Melissa Courts Suite 237, Port Benjamin, NJ 39487",active,2024-04-12 13:33:01
+47,Smith-Fowler Supply,oliviahenderson@leonard.com,+1-542-263-5021x7064,"22241 Kennedy Ports Suite 471, South Ryanmouth, IN 85031",active,2024-03-30 18:09:19
+48,King-Marshall Supply,dennissoto@washington.com,+1-946-906-5512,"27352 Smith Hollow Suite 486, Brittanychester, VA 73345",active,2023-02-01 10:34:37
+49,Martin Inc Supply,schmidtstephanie@medina.com,289-736-1383x016,"3476 Cindy Corner Apt. 011, Mccarthyside, RI 86874",active,2023-09-26 22:43:48
+50,"Oconnor, Davidson and Velazquez Supply",smithemily@weeks.com,+1-909-286-2519,"66271 Ruth Meadows, East Thomasborough, FL 91493",active,2023-06-19 11:46:15
